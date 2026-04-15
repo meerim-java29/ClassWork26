@@ -4,6 +4,8 @@ out/
 !**/src/test/**/out/
 .kotlin
 
+.idea
+ClassWork26.iml
 
 ### Mac OS ###
 .DS_Store
